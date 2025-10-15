@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galactic Luxuries Inc.</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Login Screen -->
+  <div id="login-container" class="glass">
+    <h1>🔒 Secure Access</h1>
+    <input type="text" id="username" placeholder="Enter Username" />
+    <input type="password" id="password" placeholder="Enter Password" />
+    <button id="login-btn">Login</button>
+    <p id="login-msg"></p>
+  </div>
+
+  <!-- Main Content -->
+  <div id="main-content" class="hidden">
+    <!-- Navigation -->
+    <nav class="glass nav">
+      <h2 class="logo">Galactic Luxuries</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#navigation">Navigation</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#content">Content</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero glass">
+      <h1>Beyond Imagination, We Sell the Impossible</h1>
+      <p>Luxury cars, space crafts, and untouchable experiences.</p>
+      <button class="glass explore-btn">Explore Now</button>
+    </section>
+
+    <!-- Navigation Page -->
+    <section id="navigation" class="section glass">
+      <h2>Navigation Bar</h2>
+      <p>Use our sleek top navigation to explore the unknown. From rare cars to interstellar jets.</p>
+    </section>
+
+    <!-- Features / Slider -->
+    <section id="features" class="section glass">
+      <h2>Featured Items</h2>
+      <div class="slider">
+        <div class="slide active">
+          <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" alt="Luxury Car">
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e" alt="Spacecraft">
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="Private Jet">
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Page -->
+    <section id="content" class="section glass">
+      <h2>About Our Vision</h2>
+      <p>
+        Our company is built on the idea that luxury knows no limits. We source and sell items from
+        the edges of imagination — designed for those who dream bigger.
+      </p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
